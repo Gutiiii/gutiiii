@@ -8,7 +8,4 @@ Founder of [Infyze](https://infyze.ch) · Technical Lead at MDigital · Basel, S
 
 <img alt="TypeScript, Java, Go, C, Rust, Svelte, Next.js, Tailwind CSS, Node.js, NestJS, Docker, Kubernetes, Azure, AWS, Cloudflare, Linux" src="./icons.svg" width="468" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gutiiii/gutiiii/output/snake-dark.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Gutiiii/gutiiii/output/snake.svg" />
-</picture>
+<img alt="Heap allocator animation" src="./heap.svg" width="100%" />
