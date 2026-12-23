@@ -1,6 +1,6 @@
 <img alt="Samuel Gutmans, Software Engineer and Founder of Infyze" src="./header.svg" width="100%" />
 
-Founder of [Infyze](https://github.com/infyze-hq) · Technical Lead at MDigital · Basel, Switzerland
+Founder of [Infyze](https://infyze.ch) · Technical Lead at MDigital · Basel, Switzerland
 
 [Website](https://gutii.ch) · [LinkedIn](https://ch.linkedin.com/in/samuelgutmans) · [Email](mailto:samuel@infyze.ch)
 
